@@ -2,92 +2,92 @@
   "channels": {
     "1548879456461127821": {
       "name": "brooke",
-      "lastMessageId": "1579139971581743236",
-      "weekLabel": "12/6 - 12/12",
+      "lastMessageId": "1581760286178676898",
+      "weekLabel": "12/13 - 12/19",
       "totalPoints": 26,
       "lifetimeGained": 26,
-      "creditedMessageId": "1576600105908183104"
+      "creditedMessageId": "1579139971581743236"
     },
     "1548879424190029925": {
       "name": "dance",
-      "lastMessageId": "1579139973037297777",
-      "weekLabel": "12/6 - 12/12",
+      "lastMessageId": "1581760287051354132",
+      "weekLabel": "12/13 - 12/19",
       "totalPoints": 34,
       "lifetimeGained": 36,
-      "creditedMessageId": "1576600106772340797",
+      "creditedMessageId": "1579139973037297777",
       "lifetimeSpent": 2
     },
     "1553225390103724173": {
       "name": "devin",
-      "lastMessageId": "1579139974811623617",
-      "weekLabel": "12/6 - 12/12",
+      "lastMessageId": "1581760287655067680",
+      "weekLabel": "12/13 - 12/19",
       "totalPoints": 44,
       "lifetimeGained": 44,
-      "creditedMessageId": "1576600107560869989"
+      "creditedMessageId": "1579139974811623617"
     },
     "1548879440610730004": {
       "name": "drew",
-      "lastMessageId": "1579139975524388879",
-      "weekLabel": "12/6 - 12/12",
+      "lastMessageId": "1581760288867225872",
+      "weekLabel": "12/13 - 12/19",
       "totalPoints": 40,
       "lifetimeGained": 40,
-      "creditedMessageId": "1576600112086650973"
+      "creditedMessageId": "1579139975524388879"
     },
     "1548879135659532299": {
       "name": "fallon",
-      "lastMessageId": "1579139977135263916",
-      "weekLabel": "12/6 - 12/12",
-      "totalPoints": 70,
-      "lifetimeGained": 70,
-      "creditedMessageId": "1576600112912662693"
+      "lastMessageId": "1581760290033508594",
+      "weekLabel": "12/13 - 12/19",
+      "totalPoints": 72,
+      "lifetimeGained": 72,
+      "creditedMessageId": "1579139977135263916"
     },
     "1548878777008783390": {
       "name": "lacey",
-      "lastMessageId": "1579139979760767029",
-      "weekLabel": "12/6 - 12/12",
+      "lastMessageId": "1581760291237273785",
+      "weekLabel": "12/13 - 12/19",
       "totalPoints": 62,
       "lifetimeGained": 62,
-      "creditedMessageId": "1576600115001425932"
+      "creditedMessageId": "1579139979760767029"
     },
     "1548879473556852897": {
       "name": "michael-y",
-      "lastMessageId": "1579139981954392226",
-      "weekLabel": "12/6 - 12/12",
+      "lastMessageId": "1581760292302491782",
+      "weekLabel": "12/13 - 12/19",
       "totalPoints": 12,
       "lifetimeGained": 12,
-      "creditedMessageId": "1576600116058525959"
+      "creditedMessageId": "1579139981954392226"
     },
     "1548896739212132382": {
       "name": "michael-w",
-      "lastMessageId": "1579139982176813119",
-      "weekLabel": "12/6 - 12/12",
-      "totalPoints": 49,
-      "lifetimeGained": 49,
-      "creditedMessageId": "1576600127374631215"
+      "lastMessageId": "1581760293422370948",
+      "weekLabel": "12/13 - 12/19",
+      "totalPoints": 50,
+      "lifetimeGained": 50,
+      "creditedMessageId": "1579139982176813119"
     },
     "1548879108807594064": {
       "name": "nick",
-      "lastMessageId": "1579139983372058765",
-      "weekLabel": "12/6 - 12/12",
+      "lastMessageId": "1581760294193995960",
+      "weekLabel": "12/13 - 12/19",
       "totalPoints": 16,
       "lifetimeGained": 16,
-      "creditedMessageId": "1576600128448368751"
+      "creditedMessageId": "1579139983372058765"
     },
     "1548886795360542771": {
       "name": "rowan",
-      "lastMessageId": "1579139984298872963",
-      "weekLabel": "12/6 - 12/12",
+      "lastMessageId": "1581760295150551172",
+      "weekLabel": "12/13 - 12/19",
       "totalPoints": 18,
       "lifetimeGained": 18,
-      "creditedMessageId": "1576600129484624105"
+      "creditedMessageId": "1579139984298872963"
     },
     "1548879405319852083": {
       "name": "sam-z",
-      "lastMessageId": "1579139986769317962",
-      "weekLabel": "12/6 - 12/12",
-      "totalPoints": 83,
-      "lifetimeGained": 83,
-      "creditedMessageId": "1576600132525363261"
+      "lastMessageId": "1581760296500859052",
+      "weekLabel": "12/13 - 12/19",
+      "totalPoints": 90,
+      "lifetimeGained": 90,
+      "creditedMessageId": "1579139986769317962"
     },
     "1548878935679303730": {
       "name": "batsy",
